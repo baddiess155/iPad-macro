@@ -169,4 +169,3 @@ UIS.InputBegan:Connect(function(input, gameProcessed)
         end)
     end
 end)
-https://raw.githubusercontent.com/baddiess155/Moblie-ginger-Macroo-/refs/heads/main/README.md
